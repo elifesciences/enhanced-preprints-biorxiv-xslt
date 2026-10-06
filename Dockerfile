@@ -1,7 +1,7 @@
 ARG node_version=18.16-slim
 
 # Base stage for building Java app
-FROM openjdk:11 as base
+FROM eclipse-temurin:11-jre as base
 
 RUN apt-get update && apt-get install -y wget libxml2-utils
 
@@ -42,7 +42,7 @@ ENV PORT 80
 CMD [ "node", "dist/server.js" ]
 
 # Add a healthcheck
-HEALTHCHECK --interval=30s --timeout=30s --start-period=5s --retries=3 CMD curl -f http://localhost:80/ -d '<test></test>' || exit 1
+HEALTHCHECK --interval=30s --timeout=30s --start-period=5s --retries=3 CMD curl  -H 'X-Passthrough: true' -f http://localhost:80/ -d '<test></test>' || exit 1
 
 FROM base as prod
 WORKDIR /app

@@ -102,8 +102,17 @@
 <contrib contrib-type="author">
 <name><surname>the Brain Interfacing Laboratory</surname></name>
 </contrib>
+<contrib contrib-type="author">
+<collab-wrap>
+<collab-name>the World Inequality Lab</collab-name>
+<contrib-group>
+<contrib><name><surname>Alvaredo</surname><given-names>Facundo</given-names></name><aff/></contrib>
+<contrib><name><surname>Piketty</surname><given-names>Thomas</given-names></name><aff/></contrib>
+</contrib-group>
+</collab-wrap>
+</contrib>
 <contrib contrib-type="author"><name><surname>the other Brain Interfacing Laboratory</surname></name></contrib>
-<aff><label>1</label><institution>Center for research in agricultural genomics, CRAG (CSIC-IRTA-UAB-UB)</institution>, <addr-line>campus UAB, Cerdanyola del Vall&#x00E8;s</addr-line>, <postal-code>08193</postal-code> <city>Barcelona</city>, <state>Catalonia</state>, <country>Spain</country></aff>
+<aff><label>1</label><institution-wrap><institution-id institution-id-type="https://ror.org/04tz2h245"/><institution>Center for research in agricultural genomics, CRAG (CSIC-IRTA-UAB-UB)</institution></institution-wrap>, <addr-line>campus UAB, Cerdanyola del Vall&#x00E8;s</addr-line>, <postal-code>08193</postal-code> <city>Barcelona</city>, <state>Catalonia</state>, <country>Spain</country></aff>
 </contrib-group>
 <author-notes>
 <fn id="n1" fn-type="present-address"><label>8</label><p>Present Institution: Parean biotechnologies, Saint-Malo, France</p></fn>
@@ -135,16 +144,97 @@
 <license><license-p>The copyright holder for this pre-print is the author. All rights reserved. The material may not be redistributed, re-used or adapted without the author's permission.</license-p></license>
 </permissions>
 <self-uri xlink:href="223354.pdf" content-type="pdf" xlink:role="full-text"/>
+<related-object content-type="pre-results" document-id="dummy-trial-2" document-id-type="clinical-trial-number" source-id="DRKS" source-id-type="registry-name" source-type="clinical-trials-registry" xlink:href="https://drks.de/search/en/trial/dummy-trial-2">dummy-trial-2</related-object>
 <abstract>
-<title>Abstract</title><p>T cell receptors (TCRs) are formed by stochastic gene rearrangements, theoretically generating &#x003E;10<sup>19</sup> sequences. They are selected during thymopoiesis, which releases a repertoire of about 10<sup>8</sup> unique TCRs per individual. How evolution shaped a process that produces TCRs that can effectively handle a countless and evolving set of infectious agents is a central question of immunology. The paradigm is that a diverse enough repertoire of TCRs should always provide a proper, though rare, specificity for any given need. Expansion of such rare T cells would provide enough fighters for an effective immune response and enough antigen-experienced cells for memory. We show here that human thymopoiesis releases a large population of CD8<sup>&#x002B;</sup> T cells harboring &#x03B1;/&#x03B2; paired TCRs that (i) have high generation probabilities and (ii) a preferential usage of some V and J genes, (iii) are shared between individuals and (iv) can each recognize and be activated by multiple unrelated viral peptides, notably from EBV, CMV and influenza. These polyspecific T cells may represent a first line of defense that is mobilized in response to infections before a more specific response subsequently ensures viral elimination. Our results support an evolutionary selection of polyspecific &#x03B1;/&#x03B2; TCRs for broad antiviral responses and heterologous immunity.</p>
+<title>Abstract</title>
+<p>T cell receptors (TCRs) are formed by stochastic gene rearrangements, theoretically generating &#x003E;10<sup>19</sup> sequences. They are selected during thymopoiesis, which releases a repertoire of about 10<sup>8</sup> unique TCRs per individual. How evolution shaped a process that produces TCRs that can effectively handle a countless and evolving set of infectious agents is a central question of immunology. The paradigm is that a diverse enough repertoire of TCRs should always provide a proper, though rare, specificity for any given need. Expansion of such rare T cells would provide enough fighters for an effective immune response and enough antigen-experienced cells for memory. We show here that human thymopoiesis releases a large population of CD8<sup>&#x002B;</sup> T cells harboring &#x03B1;/&#x03B2; paired TCRs that (i) have high generation probabilities and (ii) a preferential usage of some V and J genes, (iii) are shared between individuals and (iv) can each recognize and be activated by multiple unrelated viral peptides, notably from EBV, CMV and influenza. These polyspecific T cells may represent a first line of defense that is mobilized in response to infections before a more specific response subsequently ensures viral elimination. Our results support an evolutionary selection of polyspecific &#x03B1;/&#x03B2; TCRs for broad antiviral responses and heterologous immunity.</p>
+<sec>
+<title>Clinical trial number:</title>
+<p><related-object content-type="pre-results" document-id="dummy-trial" document-id-type="clinical-trial-number" source-id="DRKS" source-id-type="registry-name" source-type="clinical-trials-registry" xlink:href="https://drks.de/search/en/trial/dummy-trial">dummy-trial</related-object>.</p>
+</sec>
 </abstract>
+<abstract abstract-type="graphical">
+<title>Graphical abstract</title>
+<fig id="figa1" position="float" orientation="portrait" fig-type="figure">
+<label>Figure</label>
+<caption>
+<title>Title.</title>
+<p>Figure caption.</p>
+</caption>
+<graphic xlink:href="g-fig.tif"/>
+<permissions>
+<copyright-statement>© 2014, copyright holder</copyright-statement>
+<copyright-year>2014</copyright-year>
+<copyright-holder>copyright holder</copyright-holder>
+<license>
+<license-p>Panel D is reproduced from published under a <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution License (CC BY-NC-ND 4.0)</ext-link></license-p>
+</license>
+</permissions>
+<attrib>Photo in panel <italic>A</italic> credited to some photographer.</attrib>
+</fig>
+</abstract>
+<abstract>
+<title>Highlights</title>
+<list list-type="bullet">
+<list-item><p>The retina utilizes a complex energy switchboard consisting of the Krebs cycle, mini-Krebs cycle, Cahill cycle, and Cori cycle.</p></list-item>
+<list-item><p>Mini-Krebs cycle runs more efficiently than &#x2018;full&#x2019; Krebs cycle.</p></list-item>
+<list-item><p>Alanine transaminase decouples glycolysis from the Krebs cycle.</p></list-item>
+<list-item><p>Lactate, alanine, and N-acetylaspartate are distinctive energetic pathway signatures.</p></list-item>
+</list>
+</abstract>
+<funding-group>
+<award-group id="funding-1">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/00hhkn466</institution-id>
+<institution>Japan Society for the Promotion of Science</institution>
+</institution-wrap>
+</funding-source>
+<award-id>Some ID</award-id>
+</award-group>
+<award-group id="funding-1a">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/00hhkn466</institution-id>
+<institution>Japan Society for the Promotion of Science</institution>
+</institution-wrap>
+</funding-source>
+<award-id>Another ID</award-id>
+</award-group>
+<award-group id="funding-2">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/00097mb19</institution-id>
+<institution>Japan Science and Technology Agency</institution>
+</institution-wrap>
+</funding-source>
+<award-id award-id-type="doi">10.52926/jpmjfr204l</award-id>
+<principal-award-recipient>
+<name><surname>Klatzmann</surname><given-names>David</given-names></name>
+</principal-award-recipient>
+</award-group>
+<award-group id="funding-3">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/04hjbmv12</institution-id>
+<institution>Takeda (Japan)</institution>
+</institution-wrap>
+</funding-source>
+</award-group>
+<award-group id="funding-3a">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/00jep9q10</institution-id>
+<institution>KOSÉ Cosmetology Research Foundation</institution>
+</institution-wrap>
+</funding-source>
+</award-group>
+</funding-group>
 <counts>
 <page-count count="59"/>
 </counts>
 </article-meta>
 <notes>
-<notes notes-type="competing-interest-statement">
-<title>COMPETING INTEREST STATEMENT</title><p>The authors have declared no competing interest.</p></notes>
 <fn-group content-type="external-links">
 <fn fn-type="dataset"><p>
 <ext-link ext-link-type="uri" xlink:href="https://vdjdb.cdr3.net">https://vdjdb.cdr3.net</ext-link>.
@@ -193,7 +283,7 @@
 <list-item><p>Generation probability of dispersed and clustered &#x03B2;CDR3aa in DPCD3&#x002B; or CD8&#x002B; cells. &#x002A;&#x002A;&#x002A;&#x002A;p&#x003C;0.0001, Mann-Whitney test).</p></list-item>
 <list-item><p>Correlation between <italic>Pgen</italic> and &#x03B2;CDR3 number of connections in the CD8<sup>&#x002B;</sup> thymocyte repertoire. Contour plot represent the generation probability as a function of &#x03B2;CDR3 connections in the CD8<sup>&#x002B;</sup> thymocytes for donor P29. Linear regression curves between <italic>Pgen</italic> and number of connections are represented as red dotted lines (&#x201C;y&#x201D; represent the regression curve&#x2019;s equation). Pearson correlation coefficient &#x201C;R&#x201D; and p-value &#x201C;p&#x201D; are calculated for each individual (<xref rid="figS3" ref-type="fig">Supplementary Figure 3C</xref>).</p></list-item>
 <list-item><p>PCA analysis of TRB VJ gene combinations in CD8 thymocytes. Blue: dispersed nodes; Red: clustered nodes.</p></list-item></list></p></caption>
-<graphic xlink:href="223354v2_fig1.tif"/>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="223354v2_fig1.tif"/>
 </fig>
 <p>The probability of generation (<italic>Pgen</italic>) of a given TCR varies enormously from one TCR to the other. The clustered TCRs from both DPCD3<sup>&#x002B;</sup> and CD8<sup>&#x002B;</sup> thymocytes have a significantly higher <italic>Pgen</italic> (p&#x003C;0.0001) than the dispersed ones (<xref rid="fig1" ref-type="fig">Fig. 1E</xref>). <italic>Pgen</italic> also increased significantly (p&#x003C;0.0001) from DPCD3<sup>&#x002B;</sup> to CD8<sup>&#x002B;</sup> thymocytes (<xref rid="fig1" ref-type="fig">Fig. 1E</xref>). Moreover, there is a robust and remarkable correlation between &#x03B2;CDR3 generation probability and their number of connections (p&#x003C;0.0001) (<xref rid="fig1" ref-type="fig">Fig. 1F</xref> and <xref ref-type="fig" rid="figS3">Fig. S3C</xref>).</p>
 <p>Clustered &#x03B2;CDR3s belong to TCRs that have a preferential usage of V and J genes, with a significant (p&#x003C;0.01) overrepresentation of V&#x03B2; 12-3, 27, 5-1, and 7-9 and of JB 1-1 and 2-7 (<xref ref-type="fig" rid="figS3">Fig. S3D-E</xref>). This results in a clear separation of clustered versus dispersed TCRs in a principal component analysis of VJ usages (<xref rid="fig1" ref-type="fig">Fig. 1G</xref>).</p>
@@ -209,7 +299,7 @@
 <list-item><p>The number of public &#x03B2;CDR3s in CD8<sup>&#x002B;</sup> thymocytes is independent of the number of HLA-I alleles shared. Each dot represents the number of &#x03B2;CDR3s shared between two donors in the first 18,000 CD8<sup>&#x002B;</sup> thymocytes. There is no significant difference in the number of public &#x03B2;CDR3s according to the number of HLA-I alleles shared(p&#x003E;0.1, Mann-Whitney test). The number of public &#x03B2;CDR3s is independent of the number of HLA alleles shared.</p></list-item>
 <list-item><p>Public convergence of &#x03B2;CDR3 recognition properties during thymopoiesis. CDR3 connections between individuals. The top 1,500 &#x03B2;CDR3s were sampled from DPCD3<sup>&#x002B;</sup> (upper square) and CD8<sup>&#x002B;</sup> (lower square) cells from each individual and pooled. The CDR3s are clustered based on LD&#x2264;1 with colour and size both representing the level of sharing between individuals for each CDR3.</p></list-item>
 <list-item><p>Convergence of public &#x03B2;CDR3 specificities during thymopoiesis. Bar plots representing the percentage of CDR3s from an individual that are connected to CDR3s of other individuals, for DPCD3<sup>&#x002B;</sup> and CD8<sup>&#x002B;</sup> thymocytes. The first two bars represent CDR3s that are not connected (n&#x003D;1). The number of unconnected nodes in DPCD3<sup>&#x002B;</sup> is higher than in CD8<sup>&#x002B;</sup> (&#x002A;p&#x003D;0.002). The other bars represent the percentage of CDR3s connected between individuals. The number of nodes connected to 3 to 10 individuals is significantly higher in CD8<sup>&#x002B;</sup> than in DPCD3<sup>&#x002B;</sup> cells (&#x002A;p&#x003C;0.01, multiple t-test).</p></list-item></list></p></caption>
-<graphic xlink:href="223354v2_fig2.tif"/>
+<graphic mimetype="image/tiff" xlink:href="223354v2_fig2.tif"/>
 </fig>
 </sec>
 <sec id="s2c">
@@ -338,12 +428,24 @@
 </sec>
 <sec id="s4m">
 <title>Detection of CMV pp65-specific T cells by intracellular staining with anti-INF-&#x03B3;-PE</title>
-<p>CMVpp65 selected CTL were stimulated for 6 hours in TexMacs medium (without human serum and IL-2) with 20 &#x00B5;L PepTivator-CMVpp65 per mL of cell suspension. Brefeldin-A was added at 10 &#x00B5;g/ml. Negative control (CTL without stimulation) and positive control (CTL stimulated with PMA-ionomycin) were also included. Stimulation with irrelevant peptides was also performed with PepTivator-CMV IE-1 (Miltenyi (130-093-494) and PepTivator-EBV BZLF1 (Miltenyi (130-093-612). Cells were then stained with anti-CD8-FITC, fixed, permeabilized and intracellularly stained with anti-INF-&#x03B3;-PE.</p>
+<p>CMVpp65 <code>test()</code> selected CTL were stimulated for 6 hours in TexMacs medium (without human serum and IL-2) with 20 &#x00B5;L PepTivator-CMVpp65 per mL of cell suspension. Brefeldin-A was added at 10 &#x00B5;g/ml. Negative control (CTL without stimulation) and positive control (CTL stimulated with PMA-ionomycin) were also included. Stimulation with irrelevant peptides was also performed with PepTivator-CMV IE-1 (Miltenyi (130-093-494) and PepTivator-EBV BZLF1 (Miltenyi (130-093-612). Cells were then stained with anti-CD8-FITC, fixed, permeabilized and intracellularly stained with anti-INF-&#x03B3;-PE.</p>
+<code>
+for $y in $x ....
+return :shrug:
+</code>
 </sec>
 <sec id="s4n">
 <title>Peptide dose-response of TCR transductants</title>
 <p>TCR transductants were generated as described [Mann, Zhou, Front Immunol 2020]. Briefly, 5KC T-hybridoma cells (kindly provided by M. Nakayama, Barbara Davis Center, Aurora, CO) were transduced with the NFAT-driven fluorescent reporter ZsGreen-1 along with human CD8 by spinoculation with retroviral supernatant produced from phoenix-eco cells (ATCC CRL-3214). These cells were subsequently transduced with retroviral vectors encoding a chimeric TCR alpha gene followed by a porcine teschovirus-1 2A (P2A) peptide and a chimeric TCR beta gene synthesized by TwistBioscience. K562 cells (ATCC CCL-243) were transduced with lentiviral vectors (TakaraBio) encoding HLA-A&#x002A;02:01 or HLA-A&#x002A;03:01 by spinoculation with ultracentrifuge concentrated viral particles produced from 293T-HEK-TN cells (System biosciences), followed by sorting of cells stained with anti-human HLA-A, B, C antibody conjugated with PE-Cy7 (clone W6/32, BioLegend).</p>
 <p>TCR transductants (20,000 cells per well) were stimulated for 18 h with individual peptides at different concentrations (9 10-fold serial dilutions from 100 &#x03BC;M) in the presence of HLA-A&#x002A;02:01&#x002B; or HLA-A&#x002A;03:01&#x002B; K562 cells (50,000 cells per well), followed by analysis of ZsGreen-1 expression. Peptides (from Synpeptide) tested for the response by TCRs are GILGFVFTL (Flu MP 58&#x2013;66), GLCTLVAML (EBV BMLF1 280-288), KLGGALQAK (CMV IE1 280-288), VMNILLQYV (GAD65 114-122), VAANIVLTV (ZnT8 186-194) and other sequences selected by testing a GAD 114-122-reactive TCR by combinatorial peptide libraries, as described(<italic><xref ref-type="bibr" rid="c30">30</xref></italic>) EC50 values were calculated using the nonlinear regression log (agonist) vs. response (three parameters) equation model in GraphPad Prism 9.</p>
+<p><italic>In silico</italic> predictions were compared to matched phenotype data and the following accuracy metrics were calculated:</p>
+<disp-formula id="ueqn1">
+<graphic xlink:href="530115v2_ueqn1.gif"/>
+</disp-formula>
+<disp-formula id="ueqn2">
+<graphic xlink:href="530115v2_ueqn2.gif"/>
+</disp-formula>
+<p>Model metabolite and reaction ... </p>
 </sec>
 </sec>
 <sec id="s5">
@@ -366,8 +468,33 @@
 <sec sec-type="supplementary-material">
 <title>Supporting information</title>
 <supplementary-material>
-<label>Supplemental figures</label>
+<label>Supp file 1</label>
 <media xlink:href="supplements/468444_file02.pdf"/>
+</supplementary-material>
+<supplementary-material>
+<label>Supp file 2</label>
+<caption>
+<p>This is a para. <ext-link ext-link-type="uri" xlink:href="https://elifesciences.org/">a <italic>link</italic></ext-link>.</p>
+</caption>
+<media xlink:href="supplements/468444_file03.pdf"/>
+</supplementary-material>
+<supplementary-material>
+<label>Supp file 3</label>
+<caption>
+<title>This is a title</title>
+<p>This is a para.</p>
+</caption>
+<media xlink:href="supplements/468444_file03.pdf"/>
+</supplementary-material>
+<supplementary-material>
+<label>Supp file 4.</label>
+<caption>
+<title>This is a title</title>
+</caption>
+<media xlink:href="supplements/468444_file03.pdf"/>
+</supplementary-material>
+<supplementary-material>
+<media xlink:href="supplements/468444_file03.pdf"/>
 </supplementary-material>
 </sec>
 </body>
@@ -524,9 +651,9 @@
 <label>Figure S7.</label>
 <caption><title>Binding properties of single cell TCRs</title>
 <p><list list-type="alpha-upper">
-<list-item><p>Network of tetramer-binding CDR3s from public database (VDJdb) identifying CDR3s with multiple viral specificities. Each dot represents a single CDR3. Dot are connected by edges defined by Levenshtein distance of &#x2264;1 (one AA substitution/insertion/deletion). Each dot represents a CDR3 with at least 2 specificities for 2 different viruses. The colors are related to a specific virus. The specificities of these CDR3 were identified by tetramer staining.</p></list-item>
-<list-item><p>Venn diagram representing specificities for 5 different viruses of the 13,557 unique virus-associated CDR3s (those from <xref rid="fig3" ref-type="fig">Figure 3e</xref>, LD&#x2264;1).</p></list-item>
-<list-item><p>MDS representation of MH dissimilarity index for EBV repertoire. The MH index are calculated for each repertoire specific of EBV antigen (n&#x003D;16). Each point represents a patient and each color an antigen.</p></list-item></list></p></caption>
+<list-item><label>*</label><p>Network of tetramer-binding CDR3s from public database (VDJdb) identifying CDR3s with multiple viral specificities. Each dot represents a single CDR3. Dot are connected by edges defined by Levenshtein distance of &#x2264;1 (one AA substitution/insertion/deletion). Each dot represents a CDR3 with at least 2 specificities for 2 different viruses. The colors are related to a specific virus. The specificities of these CDR3 were identified by tetramer staining.</p></list-item>
+<list-item><label>**</label><p>Venn diagram representing specificities for 5 different viruses of the 13,557 unique virus-associated CDR3s (those from <xref rid="fig3" ref-type="fig">Figure 3e</xref>, LD&#x2264;1).</p></list-item>
+<list-item><label>***</label><p>MDS representation of MH dissimilarity index for EBV repertoire. The MH index are calculated for each repertoire specific of EBV antigen (n&#x003D;16). Each point represents a patient and each color an antigen.</p></list-item></list></p></caption>
 <graphic xlink:href="223354v2_figS7.tif"/>
 </fig>
 <fig id="figS8" position="float" orientation="portrait" fig-type="figure">
@@ -701,7 +828,7 @@
 <sec id="s12">
 <title>Existing Termination Methods</title>
 <p>Existing termination methods include physical damage, endovascular occlusion, Rose Bengal mediated photothrombosis, and chemical lesioning.</p>
-<p>There are several well established techniques for mechanically damaging a small area of cortex to create a lesion, including blade lesioning <bold><italic><xref ref-type="bibr" rid="c46">Horsley and Schafer (1888</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c38">Sherrington (1893</xref></italic></bold>), vacuum aspiration <bold><italic><xref ref-type="bibr" rid="c24">Darling et al. (2016</xref></italic></bold>), vascular cauterization <bold><italic><xref ref-type="bibr" rid="c75">Nudo et al. (2003</xref></italic></bold>), and vascular ligation <bold><italic><xref ref-type="bibr" rid="c23">Rumajogee et al. (2016</xref></italic></bold>). All of these techniques require surgical access to cortex, which would likely disrupt an existing implanted microelectode array. Additionally, the sedation necessary for the surgery would prevent behavioral testing on the day of the lesion, precluding measurements of acute inactivation. Further, these techniques often create large lesions, and do not offer sub-millimeter precision.</p>
+<p>There are several well established techniques for mechanically damaging a small area of cortex to create a lesion, including blade lesioning <bold><italic><xref ref-type="bibr" rid="c46">Horsley and Schafer (1888</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c38">Sherrington (1893</xref></italic></bold>), vacuum aspiration <bold><italic><xref ref-type="bibr" rid="c24">Darling et al. (2016</xref></italic></bold>), vascular cauterization <bold><italic><xref ref-type="bibr" rid="c22">Nudo et al. (2003</xref></italic></bold>), and vascular ligation <bold><italic><xref ref-type="bibr" rid="c23">Rumajogee et al. (2016</xref></italic></bold>). All of these techniques require surgical access to cortex, which would likely disrupt an existing implanted microelectode array. Additionally, the sedation necessary for the surgery would prevent behavioral testing on the day of the lesion, precluding measurements of acute inactivation. Further, these techniques often create large lesions, and do not offer sub-millimeter precision.</p>
 <p>Endovascular techniques are commonly used as models of stroke. For example, endovascular physical occlusion of the middle cerebral artery (MCA) of one hemisphere is a common rodent model of stroke <bold><italic><xref ref-type="bibr" rid="c32">Fluri et al. (2015</xref></italic></bold>), but it is challenging to precisely control the extent of cortical damage. MCA occlusion could cause indiscriminate injury to a large regions of cortex, due to continued, widespread neuronal death after the occlusion. It could potentially damage the area in which the microelectrode array is implanted, preventing meaningful recordings. As one descends into smaller branches of the MCA, survivability, localization, and reproducibility of ischemic results improve <bold><italic><xref ref-type="bibr" rid="c55">Kuraoka et al. (2009</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c19">Clark et al. (2019</xref></italic></bold>), but it is technically challenging to be precise with the occlusion without coming close to the implanted array, again risking disrupting the implantation site.</p>
 <p>Another endovascular technique is photothrombosis, which does not require an additional surgery to implement, limiting disruption of the microelectrode array. <bold><italic><xref ref-type="bibr" rid="c42">Gulati et al. (2015</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c28">Ramanathan et al. (2018</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c50">Khateeb et al. (2019</xref></italic></bold>). This approach uses rose bengal, a photosenstive dye, injected intravenously into the circulatory system. When 561nm green light is shined over a blood vessel, the dye undergoes a local conformational change and generates singlet oxygen, damaging arterial endothelial cells and initiating the clotting cascade&#x2013;resulting in damage resembling an ischemic stroke <bold><italic><xref ref-type="bibr" rid="c10">Watson et al. (1985</xref></italic></bold>); <bold><italic><xref ref-type="bibr" rid="c11">Carmichael (2005</xref></italic></bold>). This approach can be used to deliver a well-localized lesional boundary. In rodents, this can be done entirely non-invasively because green light penetrates through the thin layer of skull. In larger animals, a method of light delivery is needed. If an optical fiber is chronically implanted at the time of electrode array insertion, light can be delivered without surgery and lesions can be made without disrupting the array, but this chronically implanted fiber may act as a route for infection. Alternatively, the fiber could be placed though a burr hole made at the time of the lesion, but this may compromise localization accuracy like other burr-hole techniques.</p>
 <p>Chemical lesioning is done by injecting a damaging chemical into the cortical region. These chemicals can be excitotoxic pharmacologic agents like ibotenic acid that selectively and directly damage neuronal cell bodies <bold><italic><xref ref-type="bibr" rid="c8">Murata et al. (2008</xref></italic></bold>), or they can be vasoconstrictors like endothelin-1 that create anoxic cortical injury <bold><italic><xref ref-type="bibr" rid="c23">Dai et al. (2017</xref></italic></bold>). These chemicals have the same potential drawbacks of other injection-based methods: either a permanent pathway is added to allow precise injection in the area of the microelectrode array, creating a route for infection, or injection is done through a burr hole, making it difficult to localize to the region of the array and disrupting experimental continuity. It is also difficult to control the spread of the chemicals, preventing precision in lesion extent.</p>
@@ -779,6 +906,9 @@
 <ref id="c66"><label>66.</label><mixed-citation publication-type="journal"><string-name><given-names>X.</given-names> <surname>Qiu</surname></string-name> <etal>et al.</etal>, <article-title>Reversed graph embedding resolves complex single-cell trajectories</article-title>. <source>Nat Methods</source> <volume>14</volume>, <fpage>979</fpage>&#x2013;<lpage>982</lpage> (<year>2017</year>).</mixed-citation></ref>
 <ref id="c67"><label>67.</label><mixed-citation publication-type="journal"><string-name><given-names>X.</given-names> <surname>Qiu</surname></string-name> <etal>et al.</etal>, <article-title>Single-cell mRNA quantification and differential analysis with Census</article-title>. <source>Nat Methods</source> <volume>14</volume>, <fpage>309</fpage>&#x2013;<lpage>315</lpage> (<year>2017</year>).</mixed-citation></ref>
 <ref id="c68"><label>68.</label><mixed-citation publication-type="other"><string-name><surname>Nykanen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Nykanen</surname>, <given-names>I.</given-names></string-name> (<year>1991</year>) <article-title>Distilled beverages</article-title>. <source>Volatile Compounds in Foods and Beverages</source>, ed <string-name><surname>Maarse</surname> <given-names>H</given-names></string-name> (<publisher-name>Dekker Inc, New York</publisher-name>), pp <fpage>548</fpage>&#x2013;<lpage>580</lpage>.</mixed-citation></ref>
+<ref id="c69"><label>69.</label><mixed-citation publication-type="confproc"><string-name><surname>Flatla</surname>, <given-names>D. R.</given-names></string-name> <article-title>Accessibility for individuals with color vision deficiency</article-title>. in <conf-name>Proc. 24th Annu. ACM Symp. Adjun. User Interface Softw. Technol</conf-name>. <fpage>31</fpage>–<lpage>34</lpage> (<publisher-name>Association for Computing Machinery</publisher-name>, <year>2011</year>). doi:<pub-id pub-id-type="doi">10.1145/2046396.2046412</pub-id>.</mixed-citation></ref>
+<ref id="c70"><mixed-citation publication-type="software"><person-group person-group-type="author"><string-name><surname>Huwaldt</surname> <given-names>JA.</given-names></string-name></person-group> <year>2005</year>. <source>Plot Digitizer</source> <version>v2.4.1</version>.</mixed-citation></ref>
+<ref id="c71"><mixed-citation publication-type="data"><person-group person-group-type="author"><collab>Baylor College of Medicine</collab>, <collab-name>Human Genome Sequencing Center</collab-name></person-group>. <year>2015</year> <article-title>Btau_5.0.1</article-title>, <source>NCBI Genome Assembly</source> <pub-id pub-id-type="accession" xlink:href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000003205.7/">GCF_000003205.7</pub-id>.</mixed-citation></ref>
 </ref-list>
 </back>
 </article>

@@ -10,7 +10,18 @@ import {
 import { tmpdir } from 'os';
 import { join } from 'path';
 
-const transform = async (xml: string, passthrough: boolean = false) : Promise<{xml: string, logs?: string[]}> => {
+type TransformArgs = {
+  xml: string,
+  passthrough?: boolean,
+  blacklist?: string,
+};
+
+type TransformResponse = {
+  xml: string,
+  logs?: string[],
+};
+
+const transform = async ({ xml, passthrough, blacklist }: TransformArgs) : Promise<TransformResponse> => {
   return new Promise((resolve, reject) => {
     const transformScript = '/app/scripts/transform.sh';
     if (passthrough || !existsSync(transformScript)) {
@@ -32,7 +43,7 @@ const transform = async (xml: string, passthrough: boolean = false) : Promise<{x
     // Write the input xml to the temporary file
     writeFileSync(tmpXmlPath, xml);
 
-    exec(`${transformScript} --input-xml "${tmpXmlPath}" --log "${tmpLogPath}"`, (error, stdout, stderr) => {
+    exec(`${transformScript} --input-xml "${tmpXmlPath}" --log "${tmpLogPath}" --blacklist "${(blacklist ?? '')}"`, (error, stdout, stderr) => {
       if (error) {
         console.error(`Error: ${error.message}`);
         return reject('The transform script has failed. The errors have been logged.');
