@@ -182,6 +182,15 @@
 <list-item><p>Lactate, alanine, and N-acetylaspartate are distinctive energetic pathway signatures.</p></list-item>
 </list>
 </abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Astrocyte</kwd>
+<kwd>RNA regulation</kwd>
+<kwd>morphology</kwd>
+<kwd>calcium</kwd>
+<kwd>synapses</kwd>
+<kwd>anxiety</kwd>
+</kwd-group>
 <funding-group>
 <award-group id="funding-1">
 <funding-source>
@@ -917,4 +926,37 @@ return :shrug:
 </sec>
 </sec>
 </back>
+<sub-article id="sa0" article-type="editor-report">
+<front-stub>
+<article-id pub-id-type="doi">10.7554/eLife.111940.2.sa3</article-id>
+<title-group>
+<article-title>eLife Assessment</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Trotter</surname>
+<given-names>Justin</given-names>
+</name>
+<role specific-use="editor">Reviewing Editor</role>
+<aff>
+<institution-wrap>
+<institution-id institution-id-type="ror">https://ror.org/00f54p054</institution-id><institution>Stanford University</institution>
+</institution-wrap>
+<city>Stanford</city>
+<country>United States of America</country>
+</aff>
+</contrib>
+</contrib-group>
+<kwd-group kwd-group-type="evidence-strength">
+<kwd>Convincing</kwd>
+</kwd-group>
+<kwd-group kwd-group-type="claim-importance">
+<kwd>Important</kwd>
+</kwd-group>
+</front-stub>
+<body>
+<p>This <bold>important</bold> study provides the first in vivo evidence that nonsense-mediated mRNA decay (NMD) in mature astrocytes regulates astrocyte function, synaptic plasticity, and anxiety-related behavior. Through an integrated approach combining transcriptomics, morphological analysis, calcium imaging, electrophysiology, and behavioral assays, the authors provide <bold>convincing</bold> evidence that astrocytic NMD is critical for maintaining normal astrocyte and neural circuit function.</p>
+</body>
+</sub-article>
 </article>
