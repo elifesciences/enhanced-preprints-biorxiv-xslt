@@ -259,6 +259,28 @@ JATS version 1.4 uses [`<collab-wrap>`](https://jats.nlm.nih.gov/archiving/tag-l
 
 JATS version 1.4 recomends combining the [`mimetype`](https://jats.nlm.nih.gov/archiving/tag-library/1.4/attribute/mimetype.html) and [`mime-subtype`](https://jats.nlm.nih.gov/archiving/tag-library/1.4/attribute/mime-subtype.html) attributes. This xsl splits them up per previous version guidelines.
 
+### [/src/assessment-keywords.xsl](/src/assessment-keywords.xsl)
+
+In the XML, we currently capture Assessment terms as keywords underneath the relevent `<sub-article>` for the eLife Assessment. Encoda does not decode any content from `<sub-article>` currently so these keywords are lost. However, they could be used to more accurately identify the appropriate terms from the Assessment for display on the site (this is currently just done using a regex in EPP client). Encoda however [does decode/encode the keywords from the main article](https://github.com/stencila/encoda/blob/38f03f12fc32b72c735ada37ec24c31636e03da1/src/codecs/jats/index.ts#L705-L726) (in `<article-meta>`), e.g.:
+
+```json
+"keywords": [
+  "information bottleneck",
+  "inference",
+  "compression",
+  "heuristics",
+  "complexity",
+  "individual variability",
+  "noise",
+  "precision",
+  "bias",
+  "decision-making",
+  "bounded rationality"
+],
+```
+
+These keywords are not used for anything at all at eLife (as far as I can tell). Therefore, this XSL pulls any Assessment terms captured as keywords in `<sub-article>` and places them as if they are keywords for the whole article (in `<article-meta>`) The existing keywords in `<article-meta>` are removed (which could easily be adjusted if necessary). This is so that these keywords can be used by EPP client to determine which are the appropriate terms to identify from the Assessment (and avoid false positives).
+
 # Modify bioRxiv XML in preparation for Encoda
 
 Prerequisites:
